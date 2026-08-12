@@ -3,12 +3,13 @@ __pycache__/
 venv/
 node_modules/
 dist/
-.env
+#.env
 uploads/*
 !uploads/.gitkeep
 *.db
 artifacts/
 
-.env
+
+#.env
 venv/
 frontend/node_modules/
